@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.5.8] - 2026-12-25
+
+### Added
+- Queue controller tests covering Observe (not-found / up-to-date) and Create.
+
+### Changed
+- Built with Go 1.27.5 (previously 1.27.4).
+- Bumped Go module dependencies. `crossplane-runtime/v2` remains on the rossigee fork `v2.5.0-dev-5`.
+- Install and example package pins now reference v0.5.8.
+
 ## [v0.5.6] - 2026-11-12
 
 ### Changed
